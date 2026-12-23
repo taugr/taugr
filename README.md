@@ -1,4 +1,4 @@
-I like coding, researching, and teaching with AI.
+Trying to build things that help people and deepen our understanding
 
 <!--
 **taugr/taugr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
