@@ -1,4 +1,8 @@
-Trying to build things that help people and deepen our understanding
+I build, research and teach with AI.
+
+Interested in mathematics, cybersecurity and what AI can help us discover.
+
+[Projects](https://tau.gr/projects/) · [Research](https://tau.gr/research/) · [Writing](https://tau.gr/essays/)
 
 <!--
 **taugr/taugr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
